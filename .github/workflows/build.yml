@@ -1,0 +1,33 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for sorry / admit in the library sources
+        run: python3 scripts/check_no_sorry.py ThreeHDM.lean ThreeHDM
+
+      # Installs elan and the toolchain from lean-toolchain, runs `lake exe cache get`
+      # (Mathlib cache), then `lake build`.
+      - uses: leanprover/lean-action@v1.7.1
+        with:
+          use-mathlib-cache: true
+          build: true
+          test: false
+          lint: false
+
+      - name: Axiom audit of the main theorems
+        run: |
+          lake env lean scripts/PrintAxioms.lean | tee axioms.txt
+          if grep -q sorryAx axioms.txt; then echo "sorryAx found"; exit 1; fi
+          python3 scripts/check_axioms.py axioms.txt

@@ -1,0 +1,21 @@
+import ThreeHDM
+
+#print axioms ThreeHiggsDoublet.R_le_Q
+#print axioms ThreeHiggsDoublet.four_Q_sub_R_le
+#print axioms ThreeHiggsDoublet.three_Q_le
+#print axioms ThreeHiggsDoublet.Delta54.quarticTerm_nonneg_iff
+#print axioms ThreeHiggsDoublet.Delta54.quarticTerm_pos_iff
+#print axioms ThreeHiggsDoublet.Delta54.minLamHat_mul_N_sq_le_quarticTerm
+#print axioms ThreeHiggsDoublet.Delta54.potentialIsStable_iff
+#print axioms ThreeHiggsDoublet.Delta54.potentialIsStable_iff_of_mu_neg
+#print axioms ThreeHiggsDoublet.Delta54.potentialIsStable_iff_of_mu_nonneg
+#print axioms ThreeHiggsDoublet.Delta54.exists_nonneg_lamHat_not_potentialIsStable
+#print axioms ThreeHiggsDoublet.Delta54.potential_global_min_isLeast
+#print axioms ThreeHiggsDoublet.Delta54.global_min_orbit_eq_vertex
+#print axioms ThreeHiggsDoublet.Delta54.vertex_condition_irredundant
+#print axioms ThreeHiggsDoublet.Delta54.quarticTerm_nonneg_iff_cp
+#print axioms ThreeHiggsDoublet.Delta54.quarticTerm_nonneg_iff_U1xU1_S3
+#print axioms ThreeHiggsDoublet.Delta54.quarticTerm_nonneg_iff_Sigma36
+#print axioms ThreeHiggsDoublet.Delta54.quarticTerm_nonneg_iff_U3
+#print axioms ThreeHiggsDoublet.A4.quarticTerm_nonneg_imp_lavouraMilagre
+#print axioms ThreeHiggsDoublet.A4.S4_lavouraMilagre_iff_ivanovVazao
